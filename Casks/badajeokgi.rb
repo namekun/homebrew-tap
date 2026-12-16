@@ -1,6 +1,6 @@
 cask "badajeokgi" do
-  version "0.1.0"
-  sha256 "5f3d4a1c460d532fe6dc4a6691c1cc8bcfac891024a9da4eaae01fb016e04cec"
+  version "0.1.1"
+  sha256 "d4a8461c141f8c18bb4a329cce2d0ad81eaffd692d13fbaccd4f0bc50c8d6c30"
 
   url "https://github.com/namekun/badajeokgi-releases/releases/download/v#{version}/Badajeokgi-#{version}.dmg"
   name "받아적기"
@@ -13,6 +13,7 @@ cask "badajeokgi" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
